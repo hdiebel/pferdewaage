@@ -1,0 +1,17 @@
+WIFI_SSID="your-wifi-name"
+WIFI_PASSWORD="your-wifi-password"
+WEIGHT_UNIT="g"
+
+# If left at 0, each channel auto-tares at boot using the current empty-load value.
+DISPLAY_I2C_ADDRESS="0x3C"
+PCF8574_I2C_ADDRESS="0x20"
+NAU7802_1_ZERO_OFFSET="0"
+NAU7802_2_ZERO_OFFSET="0"
+NAU7802_3_ZERO_OFFSET="0"
+NAU7802_4_ZERO_OFFSET="0"
+
+# Counts-per-unit conversion. Replace 1 with calibrated values for each scale.
+NAU7802_1_SCALE="1"
+NAU7802_2_SCALE="1"
+NAU7802_3_SCALE="1"
+NAU7802_4_SCALE="1"
